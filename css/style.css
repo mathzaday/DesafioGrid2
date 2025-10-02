@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(226, 226, 226);
+    width: 100%;
+    height: 100%;
+}
+.parent {
+    display: grid;
+    grid-template-columns: 1fr repeat(2, 0.7fr) 1fr;
+    grid-template-rows: repeat(4, 1fr);
+    grid-column-gap: 10px;
+    grid-row-gap: 10px;
+    height: 100vh;
+    }
+
+body{
+    background-color: #9fa5af;
+}
+
+div {
+    border-radius: 20px;
+    background-position: center;
+    width: 100%;
+}
+.div1{ 
+    background-image: url(../imgs/barras.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    grid-area: 1 / 1 / 2 / 2; }
+.div2{ 
+    background-image: url(../imgs/urbanist.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    grid-area: 1 / 2 / 2 / 3; }
+.div3 { 
+    background-image: url(../imgs/sign.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 1 / 3 / 2 / 4; }
+.div4 {
+    background-image: url(../imgs/iphone.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 1 / 4 / 3 / 5; }
+.div5 { 
+    background-image: url(../imgs/remedio.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 3 / 4 / 5 / 5; }
+.div6 { 
+    background-image: url(../imgs/imagem.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 4 / 1 / 5 / 3; }
+.div7 { 
+    background-image: url(../imgs/connect.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 4 / 3 / 5 / 4; }
+.div8 {
+    background-image: url(../imgs/iphone2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 2 / 1 / 4 / 2; }
+.div9 { 
+    background-image: url(../imgs/technexus.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-area: 2 / 2 / 4 / 4; }
